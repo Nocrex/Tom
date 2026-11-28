@@ -4,8 +4,8 @@
         "authors": [
             "All contributors in the hackerpolice channel"
         ],
-        "description": "List of cheaters reported in the hackerpolice channel on the Vorobey discord server, last updated 2026-11-28 17:59:02",
-        "title": "vorobey-hackerpolice - 2026-11-28 17:59:02",
+        "description": "List of cheaters reported in the hackerpolice channel on the Vorobey discord server, last updated 2026-11-28 20:57:20",
+        "title": "vorobey-hackerpolice - 2026-11-28 20:57:20",
         "update_url": "https://raw.githubusercontent.com/Nocrex/Tom/refs/heads/main/../data/playerlist.vorobey-hackerpolice.json"
     },
     "players": [
@@ -6610,6 +6610,42 @@
             ],
             "last_seen": {
                 "time": 1795826341
+            }
+        },
+        {
+            "attributes": [
+                "cheater"
+            ],
+            "steamid": "[U:1:1823881041]",
+            "proof": [
+                "https://discord.com/channels/354645865773924352/1576332819066519562"
+            ],
+            "last_seen": {
+                "time": 1795898528
+            }
+        },
+        {
+            "attributes": [
+                "cheater"
+            ],
+            "steamid": "[U:1:646667165]",
+            "proof": [
+                "https://discord.com/channels/354645865773924352/1576332819066519562"
+            ],
+            "last_seen": {
+                "time": 1795898528
+            }
+        },
+        {
+            "attributes": [
+                "cheater"
+            ],
+            "steamid": "[U:1:764710119]",
+            "proof": [
+                "https://discord.com/channels/354645865773924352/1576323621494726768"
+            ],
+            "last_seen": {
+                "time": 1795898782
             }
         },
         {
@@ -26606,6 +26642,18 @@
             "attributes": [
                 "cheater"
             ],
+            "steamid": "[U:1:1902210981]",
+            "proof": [
+                "https://discord.com/channels/354645865773924352/1576332331554316420"
+            ],
+            "last_seen": {
+                "time": 1795898200
+            }
+        },
+        {
+            "attributes": [
+                "cheater"
+            ],
             "steamid": "[U:1:280540080]",
             "proof": [
                 "https://discord.com/channels/354645865773924352/1121780046928023613/1246195218550751383"
@@ -37996,6 +38044,18 @@
             ],
             "last_seen": {
                 "time": 1795266701
+            }
+        },
+        {
+            "attributes": [
+                "cheater"
+            ],
+            "steamid": "[U:1:638990739]",
+            "proof": [
+                "https://discord.com/channels/354645865773924352/1576314608065585194"
+            ],
+            "last_seen": {
+                "time": 1795899026
             }
         },
         {
@@ -77000,6 +77060,42 @@
             ],
             "last_seen": {
                 "time": 1795543959
+            }
+        },
+        {
+            "attributes": [
+                "cheater"
+            ],
+            "steamid": "[U:1:653643054]",
+            "proof": [
+                "https://discord.com/channels/354645865773924352/1576305173255553175"
+            ],
+            "last_seen": {
+                "time": 1795899058
+            }
+        },
+        {
+            "attributes": [
+                "cheater"
+            ],
+            "steamid": "[U:1:898747552]",
+            "proof": [
+                "https://discord.com/channels/354645865773924352/1576301464484053202"
+            ],
+            "last_seen": {
+                "time": 1795899439
+            }
+        },
+        {
+            "attributes": [
+                "cheater"
+            ],
+            "steamid": "[U:1:176287892]",
+            "proof": [
+                "https://discord.com/channels/354645865773924352/1576301464484053202"
+            ],
+            "last_seen": {
+                "time": 1795899439
             }
         },
         {
