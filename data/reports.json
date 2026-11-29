@@ -42162,7 +42162,7 @@
         ]
     },
     "398327160663834627": {
-        "count": 106,
+        "count": 105,
         "profile_id": 76561198805021335,
         "reports": [
             {
@@ -43286,18 +43286,6 @@
                 "verified": true
             },
             {
-                "date": "2026-11-28T16:18:47.716381+00:00",
-                "msg": "https://discord.com/channels/354645865773924352/1576264571176357938 <@398327160663834627> (123wenhuaxu) cheater exposed (+1 points, 105 total)",
-                "players": {
-                    "76561199475125626": {
-                        "kind": "cheater",
-                        "last_seen": "2026-11-28T16:18:47.716381+00:00"
-                    }
-                },
-                "points": 1,
-                "verified": true
-            },
-            {
                 "date": "2026-11-28T17:13:20.399493+00:00",
                 "msg": "https://discord.com/channels/354645865773924352/1576263529818886276 <@398327160663834627> (123wenhuaxu) cheater exposed (+1 points, 106 total)",
                 "players": {
@@ -44407,7 +44395,7 @@
         ]
     },
     "451418782678777856": {
-        "count": 240,
+        "count": 241,
         "profile_id": 76561198157038283,
         "reports": [
             {
@@ -47001,6 +46989,18 @@
                     "76561199162860869": {
                         "kind": "cheater",
                         "last_seen": "2026-11-29T04:32:20.812706+00:00"
+                    }
+                },
+                "points": 1,
+                "verified": true
+            },
+            {
+                "date": "2026-11-29T12:38:22.700599+00:00",
+                "msg": "https://discord.com/channels/354645865773924352/1496949942470836224 <@451418782678777856> (BrokenMartin) cheater exposed (+1 points, 241 total)",
+                "players": {
+                    "76561199148816799": {
+                        "kind": "cheater",
+                        "last_seen": "2026-11-29T12:38:22.700599+00:00"
                     }
                 },
                 "points": 1,
