@@ -51164,7 +51164,7 @@
         ]
     },
     "478023532459065345": {
-        "count": 32,
+        "count": 33,
         "profile_id": 76561198804937176,
         "reports": [
             {
@@ -51501,6 +51501,18 @@
                     }
                 },
                 "points": 2,
+                "verified": true
+            },
+            {
+                "date": "2026-11-30T03:47:40.191913+00:00",
+                "msg": "https://discord.com/channels/354645865773924352/1576804693836038164 <@478023532459065345> (Skyori!) cheater exposed (+1 points, 33 total)",
+                "players": {
+                    "76561198649015959": {
+                        "kind": "cheater",
+                        "last_seen": "2026-11-30T03:47:40.191913+00:00"
+                    }
+                },
+                "points": 1,
                 "verified": true
             }
         ]
