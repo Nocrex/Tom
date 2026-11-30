@@ -5856,7 +5856,7 @@
         ]
     },
     "1155558450525372571": {
-        "count": 49,
+        "count": 50,
         "profile_id": 76561198259327022,
         "reports": [
             {
@@ -6378,6 +6378,18 @@
                     "76561198715933479": {
                         "kind": "cheater",
                         "last_seen": "2026-11-30T00:51:37.272305+00:00"
+                    }
+                },
+                "points": 1,
+                "verified": true
+            },
+            {
+                "date": "2026-11-30T01:01:42.103331+00:00",
+                "msg": "https://discord.com/channels/354645865773924352/1576715584626892960 <@1155558450525372571> (kv.bin) cheater exposed (+1 points, 50 total)",
+                "players": {
+                    "76561198652405393": {
+                        "kind": "cheater",
+                        "last_seen": "2026-11-30T01:01:42.103331+00:00"
                     }
                 },
                 "points": 1,
@@ -44651,7 +44663,7 @@
         ]
     },
     "451418782678777856": {
-        "count": 251,
+        "count": 259,
         "profile_id": 76561198157038283,
         "reports": [
             {
@@ -47377,6 +47389,102 @@
                     "76561198257712074": {
                         "kind": "cheater",
                         "last_seen": "2026-11-30T00:53:32.717078+00:00"
+                    }
+                },
+                "points": 1,
+                "verified": true
+            },
+            {
+                "date": "2026-11-30T01:08:40.605863+00:00",
+                "msg": "https://discord.com/channels/354645865773924352/1576705425770815671 <@451418782678777856> (BrokenMartin) cheater exposed (+1 points, 252 total)",
+                "players": {
+                    "76561199816699567": {
+                        "kind": "cheater",
+                        "last_seen": "2026-11-30T01:08:40.605863+00:00"
+                    }
+                },
+                "points": 1,
+                "verified": true
+            },
+            {
+                "date": "2026-11-30T01:10:02.122287+00:00",
+                "msg": "https://discord.com/channels/354645865773924352/1576703846573547520 <@451418782678777856> (BrokenMartin) cheater exposed (+1 points, 253 total)",
+                "players": {
+                    "76561199361654112": {
+                        "kind": "cheater",
+                        "last_seen": "2026-11-30T01:10:02.122287+00:00"
+                    }
+                },
+                "points": 1,
+                "verified": true
+            },
+            {
+                "date": "2026-11-30T01:10:36.686906+00:00",
+                "msg": "https://discord.com/channels/354645865773924352/1576700162800222268 <@451418782678777856> (BrokenMartin) cheater exposed (+1 points, 254 total)",
+                "players": {
+                    "76561198259070324": {
+                        "kind": "cheater",
+                        "last_seen": "2026-11-30T01:10:36.686906+00:00"
+                    }
+                },
+                "points": 1,
+                "verified": true
+            },
+            {
+                "date": "2026-11-30T01:10:58.477038+00:00",
+                "msg": "https://discord.com/channels/354645865773924352/1576696263879950497 <@451418782678777856> (BrokenMartin) cheater exposed (+1 points, 255 total)",
+                "players": {
+                    "76561199886573695": {
+                        "kind": "cheater",
+                        "last_seen": "2026-11-30T01:10:58.477038+00:00"
+                    }
+                },
+                "points": 1,
+                "verified": true
+            },
+            {
+                "date": "2026-11-30T01:20:09.297475+00:00",
+                "msg": "https://discord.com/channels/354645865773924352/1576697100920557658 <@451418782678777856> (BrokenMartin) cheater exposed (+1 points, 256 total)",
+                "players": {
+                    "76561199518474333": {
+                        "kind": "cheater",
+                        "last_seen": "2026-11-30T01:20:09.297475+00:00"
+                    }
+                },
+                "points": 1,
+                "verified": true
+            },
+            {
+                "date": "2026-11-30T01:21:18.882614+00:00",
+                "msg": "https://discord.com/channels/354645865773924352/1576698664808616058 <@451418782678777856> (BrokenMartin) cheater exposed (+1 points, 257 total)",
+                "players": {
+                    "76561199011076799": {
+                        "kind": "cheater",
+                        "last_seen": "2026-11-30T01:21:18.882614+00:00"
+                    }
+                },
+                "points": 1,
+                "verified": true
+            },
+            {
+                "date": "2026-11-30T01:42:22.059007+00:00",
+                "msg": "https://discord.com/channels/354645865773924352/1576694478725583062 <@451418782678777856> (BrokenMartin) cheater exposed (+1 points, 258 total)",
+                "players": {
+                    "76561198721284178": {
+                        "kind": "cheater",
+                        "last_seen": "2026-11-30T01:42:22.059007+00:00"
+                    }
+                },
+                "points": 1,
+                "verified": true
+            },
+            {
+                "date": "2026-11-30T01:48:37.534751+00:00",
+                "msg": "https://discord.com/channels/354645865773924352/1576689093197172906 <@451418782678777856> (BrokenMartin) cheater exposed (+1 points, 259 total)",
+                "players": {
+                    "76561199375829394": {
+                        "kind": "cheater",
+                        "last_seen": "2026-11-30T01:48:37.534751+00:00"
                     }
                 },
                 "points": 1,
@@ -73218,7 +73326,7 @@
         ]
     },
     "943527802416795721": {
-        "count": 63,
+        "count": 64,
         "profile_id": 76561198448053566,
         "reports": [
             {
@@ -73916,6 +74024,18 @@
                     "76561198765531172": {
                         "kind": "cheater",
                         "last_seen": "2026-11-29T18:41:30.189940+00:00"
+                    }
+                },
+                "points": 1,
+                "verified": true
+            },
+            {
+                "date": "2026-11-30T01:28:01.165306+00:00",
+                "msg": "https://discord.com/channels/354645865773924352/1576768614084644924 <@943527802416795721> (cvshvh) cheater exposed (+1 points, 64 total)",
+                "players": {
+                    "76561198699747281": {
+                        "kind": "cheater",
+                        "last_seen": "2026-11-30T01:28:01.165306+00:00"
                     }
                 },
                 "points": 1,
