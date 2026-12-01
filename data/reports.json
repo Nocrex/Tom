@@ -47881,7 +47881,7 @@
         ]
     },
     "454858232301879297": {
-        "count": 177,
+        "count": 179,
         "profile_id": 76561197994760255,
         "reports": [
             {
@@ -49811,6 +49811,30 @@
                     "76561199257791593": {
                         "kind": "cheater",
                         "last_seen": "2026-11-30T00:59:10.188729+00:00"
+                    }
+                },
+                "points": 1,
+                "verified": true
+            },
+            {
+                "date": "2026-12-01T03:20:30.277317+00:00",
+                "msg": "https://discord.com/channels/354645865773924352/1576778258282709022 <@454858232301879297> (Greenmovie13) cheater exposed (+1 points, 178 total)",
+                "players": {
+                    "76561198150799438": {
+                        "kind": "cheater",
+                        "last_seen": "2026-12-01T03:20:30.277317+00:00"
+                    }
+                },
+                "points": 1,
+                "verified": true
+            },
+            {
+                "date": "2026-12-01T03:38:09.645784+00:00",
+                "msg": "https://discord.com/channels/354645865773924352/1577123124573642943 <@454858232301879297> (Greenmovie13) cheater exposed (+1 points, 179 total)",
+                "players": {
+                    "76561199493977285": {
+                        "kind": "cheater",
+                        "last_seen": "2026-12-01T03:38:09.645784+00:00"
                     }
                 },
                 "points": 1,
