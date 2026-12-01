@@ -4,8 +4,8 @@
         "authors": [
             "All contributors in the hackerpolice channel"
         ],
-        "description": "List of cheaters reported in the hackerpolice channel on the Vorobey discord server, last updated 2026-12-01 16:07:08",
-        "title": "vorobey-hackerpolice - 2026-12-01 16:07:08",
+        "description": "List of cheaters reported in the hackerpolice channel on the Vorobey discord server, last updated 2026-12-01 17:44:02",
+        "title": "vorobey-hackerpolice - 2026-12-01 17:44:02",
         "update_url": "https://raw.githubusercontent.com/Nocrex/Tom/refs/heads/main/../data/playerlist.vorobey-hackerpolice.json"
     },
     "players": [
@@ -6898,6 +6898,18 @@
             ],
             "last_seen": {
                 "time": 1796000502
+            }
+        },
+        {
+            "attributes": [
+                "cheater"
+            ],
+            "steamid": "[U:1:1158395024]",
+            "proof": [
+                "https://discord.com/channels/354645865773924352/1577104718302543953"
+            ],
+            "last_seen": {
+                "time": 1796144675
             }
         },
         {
@@ -77318,6 +77330,18 @@
             "attributes": [
                 "cheater"
             ],
+            "steamid": "[U:1:648730268]",
+            "proof": [
+                "https://discord.com/channels/354645865773924352/1576899215139803167"
+            ],
+            "last_seen": {
+                "time": 1796146395
+            }
+        },
+        {
+            "attributes": [
+                "cheater"
+            ],
             "steamid": "[U:1:1240033167]",
             "proof": [
                 "https://discord.com/channels/354645865773924352/1121780046928023613/1224821825108840669"
@@ -78386,6 +78410,42 @@
             "attributes": [
                 "cheater"
             ],
+            "steamid": "[U:1:671045011]",
+            "proof": [
+                "https://discord.com/channels/354645865773924352/1577108982424670450"
+            ],
+            "last_seen": {
+                "time": 1796145559
+            }
+        },
+        {
+            "attributes": [
+                "cheater"
+            ],
+            "steamid": "[U:1:697003722]",
+            "proof": [
+                "https://discord.com/channels/354645865773924352/1577108982424670450"
+            ],
+            "last_seen": {
+                "time": 1796145559
+            }
+        },
+        {
+            "attributes": [
+                "cheater"
+            ],
+            "steamid": "[U:1:1832984934]",
+            "proof": [
+                "https://discord.com/channels/354645865773924352/1577113261013213335"
+            ],
+            "last_seen": {
+                "time": 1796145834
+            }
+        },
+        {
+            "attributes": [
+                "cheater"
+            ],
             "steamid": "[U:1:1725671455]",
             "proof": [
                 "https://discord.com/channels/354645865773924352/1530199402927489167"
@@ -79036,6 +79096,18 @@
             "attributes": [
                 "cheater"
             ],
+            "steamid": "[U:1:807729409]",
+            "proof": [
+                "https://discord.com/channels/354645865773924352/1577377815538438214"
+            ],
+            "last_seen": {
+                "time": 1796146779
+            }
+        },
+        {
+            "attributes": [
+                "cheater"
+            ],
             "steamid": "[U:1:130122867]",
             "proof": [
                 "https://discord.com/channels/354645865773924352/1121780046928023613/1259358668613484584"
@@ -79582,6 +79654,18 @@
             ],
             "last_seen": {
                 "time": 1796059555
+            }
+        },
+        {
+            "attributes": [
+                "cheater"
+            ],
+            "steamid": "[U:1:639266558]",
+            "proof": [
+                "https://discord.com/channels/354645865773924352/1577373438375501894"
+            ],
+            "last_seen": {
+                "time": 1796147041
             }
         },
         {
