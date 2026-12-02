@@ -4,8 +4,8 @@
         "authors": [
             "All contributors in the hackerpolice channel"
         ],
-        "description": "List of cheaters reported in the hackerpolice channel on the Vorobey discord server, last updated 2026-12-02 08:09:56",
-        "title": "vorobey-hackerpolice - 2026-12-02 08:09:56",
+        "description": "List of cheaters reported in the hackerpolice channel on the Vorobey discord server, last updated 2026-12-02 09:29:54",
+        "title": "vorobey-hackerpolice - 2026-12-02 09:29:54",
         "update_url": "https://raw.githubusercontent.com/Nocrex/Tom/refs/heads/main/../data/playerlist.vorobey-hackerpolice.json"
     },
     "players": [
@@ -20777,6 +20777,30 @@
             ],
             "last_seen": {
                 "time": 1794691115
+            }
+        },
+        {
+            "attributes": [
+                "cheater"
+            ],
+            "steamid": "[U:1:636306062]",
+            "proof": [
+                "https://discord.com/channels/354645865773924352/1577494390648340480"
+            ],
+            "last_seen": {
+                "time": 1796203794
+            }
+        },
+        {
+            "attributes": [
+                "cheater"
+            ],
+            "steamid": "[U:1:1214806674]",
+            "proof": [
+                "https://discord.com/channels/354645865773924352/1577494390648340480"
+            ],
+            "last_seen": {
+                "time": 1796203794
             }
         },
         {
