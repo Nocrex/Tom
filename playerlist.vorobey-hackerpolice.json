@@ -4,8 +4,8 @@
         "authors": [
             "All contributors in the hackerpolice channel"
         ],
-        "description": "List of cheaters reported in the hackerpolice channel on the Vorobey discord server, last updated 2026-12-03 19:32:41",
-        "title": "vorobey-hackerpolice - 2026-12-03 19:32:41",
+        "description": "List of cheaters reported in the hackerpolice channel on the Vorobey discord server, last updated 2026-12-03 20:56:39",
+        "title": "vorobey-hackerpolice - 2026-12-03 20:56:39",
         "update_url": "https://raw.githubusercontent.com/Nocrex/Tom/refs/heads/main/../data/playerlist.vorobey-hackerpolice.json"
     },
     "players": [
@@ -7054,6 +7054,30 @@
             ],
             "last_seen": {
                 "time": 1796325959
+            }
+        },
+        {
+            "attributes": [
+                "cheater"
+            ],
+            "steamid": "[U:1:809647173]",
+            "proof": [
+                "https://discord.com/channels/354645865773924352/1578117783206498439"
+            ],
+            "last_seen": {
+                "time": 1796330651
+            }
+        },
+        {
+            "attributes": [
+                "cheater"
+            ],
+            "steamid": "[U:1:635164151]",
+            "proof": [
+                "https://discord.com/channels/354645865773924352/1578124901796151346"
+            ],
+            "last_seen": {
+                "time": 1796331019
             }
         },
         {
@@ -17861,6 +17885,18 @@
             ],
             "last_seen": {
                 "time": 1796268847
+            }
+        },
+        {
+            "attributes": [
+                "cheater"
+            ],
+            "steamid": "[U:1:1018036062]",
+            "proof": [
+                "https://discord.com/channels/354645865773924352/1578091858788098048"
+            ],
+            "last_seen": {
+                "time": 1796329201
             }
         },
         {
@@ -30245,6 +30281,30 @@
             "attributes": [
                 "cheater"
             ],
+            "steamid": "[U:1:765519911]",
+            "proof": [
+                "https://discord.com/channels/354645865773924352/1578098044690239599"
+            ],
+            "last_seen": {
+                "time": 1796330128
+            }
+        },
+        {
+            "attributes": [
+                "cheater"
+            ],
+            "steamid": "[U:1:1053299036]",
+            "proof": [
+                "https://discord.com/channels/354645865773924352/1578098826919682058"
+            ],
+            "last_seen": {
+                "time": 1796330363
+            }
+        },
+        {
+            "attributes": [
+                "cheater"
+            ],
             "steamid": "[U:1:1515030587]",
             "proof": [
                 "https://discord.com/channels/354645865773924352/1310650331042152510"
@@ -34667,6 +34727,18 @@
             ],
             "last_seen": {
                 "time": 1796047345
+            }
+        },
+        {
+            "attributes": [
+                "cheater"
+            ],
+            "steamid": "[U:1:780723756]",
+            "proof": [
+                "https://discord.com/channels/354645865773924352/1578139819320545330"
+            ],
+            "last_seen": {
+                "time": 1796329127
             }
         },
         {
@@ -73387,6 +73459,30 @@
             ],
             "last_seen": {
                 "time": 1794590607
+            }
+        },
+        {
+            "attributes": [
+                "cheater"
+            ],
+            "steamid": "[U:1:637433909]",
+            "proof": [
+                "https://discord.com/channels/354645865773924352/1578129474933891122"
+            ],
+            "last_seen": {
+                "time": 1796331399
+            }
+        },
+        {
+            "attributes": [
+                "cheater"
+            ],
+            "steamid": "[U:1:635850830]",
+            "proof": [
+                "https://discord.com/channels/354645865773924352/1578129474933891122"
+            ],
+            "last_seen": {
+                "time": 1796331399
             }
         },
         {
