@@ -13174,7 +13174,7 @@
         ]
     },
     "1385765815051354234": {
-        "count": 1,
+        "count": 2,
         "profile_id": 76561197964635660,
         "reports": [
             {
@@ -13184,6 +13184,18 @@
                     "76561199473675378": {
                         "kind": "cheater",
                         "last_seen": "2026-12-02T08:02:19.667484+00:00"
+                    }
+                },
+                "points": 1,
+                "verified": true
+            },
+            {
+                "date": "2026-12-03T09:06:22.480241+00:00",
+                "msg": "https://discord.com/channels/354645865773924352/1577971296858406993 <@1385765815051354234> (bleachedweeb) cheater exposed (+1 points, 2 total)",
+                "players": {
+                    "76561199517888603": {
+                        "kind": "cheater",
+                        "last_seen": "2026-12-03T09:06:22.480241+00:00"
                     }
                 },
                 "points": 1,
@@ -29332,18 +29344,6 @@
                 "verified": true
             },
             {
-                "date": "2026-12-03T03:25:35.158666+00:00",
-                "msg": "https://discord.com/channels/354645865773924352/1577782859480043611 <@293943718233505802> (doorknob) cheater exposed (+1 points, 100 total)",
-                "players": {
-                    "76561199180519396": {
-                        "kind": "cheater",
-                        "last_seen": "2026-12-03T03:25:35.158666+00:00"
-                    }
-                },
-                "points": 1,
-                "verified": true
-            },
-            {
                 "date": "2026-12-03T03:29:59.750554+00:00",
                 "msg": "https://discord.com/channels/354645865773924352/1577783258970726490 <@293943718233505802> (doorknob) cheater exposed (+2 points, 102 total)",
                 "players": {
@@ -29357,6 +29357,18 @@
                     }
                 },
                 "points": 2,
+                "verified": true
+            },
+            {
+                "date": "2026-12-03T09:52:33.976459+00:00",
+                "msg": "https://discord.com/channels/354645865773924352/1577782859480043611 <@293943718233505802> (doorknob) cheater exposed (+1 points, 102 total)",
+                "players": {
+                    "76561198133987029": {
+                        "kind": "cheater",
+                        "last_seen": "2026-12-03T09:52:33.976459+00:00"
+                    }
+                },
+                "points": 1,
                 "verified": true
             }
         ]
