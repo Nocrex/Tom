@@ -4,8 +4,8 @@
         "authors": [
             "All contributors in the hackerpolice channel"
         ],
-        "description": "List of cheaters reported in the hackerpolice channel on the Vorobey discord server, last updated 2026-12-03 12:34:13",
-        "title": "vorobey-hackerpolice - 2026-12-03 12:34:13",
+        "description": "List of cheaters reported in the hackerpolice channel on the Vorobey discord server, last updated 2026-12-03 16:53:56",
+        "title": "vorobey-hackerpolice - 2026-12-03 16:53:56",
         "update_url": "https://raw.githubusercontent.com/Nocrex/Tom/refs/heads/main/../data/playerlist.vorobey-hackerpolice.json"
     },
     "players": [
@@ -12905,6 +12905,30 @@
             ],
             "last_seen": {
                 "time": 1796051601
+            }
+        },
+        {
+            "attributes": [
+                "cheater"
+            ],
+            "steamid": "[U:1:1320564109]",
+            "proof": [
+                "https://discord.com/channels/354645865773924352/1578085101240193054"
+            ],
+            "last_seen": {
+                "time": 1796315339
+            }
+        },
+        {
+            "attributes": [
+                "cheater"
+            ],
+            "steamid": "[U:1:1110002698]",
+            "proof": [
+                "https://discord.com/channels/354645865773924352/1578086275263504564"
+            ],
+            "last_seen": {
+                "time": 1796315527
             }
         },
         {
@@ -68580,6 +68604,18 @@
             "attributes": [
                 "cheater"
             ],
+            "steamid": "[U:1:1738088147]",
+            "proof": [
+                "https://discord.com/channels/354645865773924352/1578048425394700399"
+            ],
+            "last_seen": {
+                "time": 1796314866
+            }
+        },
+        {
+            "attributes": [
+                "cheater"
+            ],
             "steamid": "[U:1:1925299557]",
             "proof": [
                 "https://discord.com/channels/354645865773924352/1403083385928155276"
@@ -72043,6 +72079,18 @@
             ],
             "last_seen": {
                 "time": 1796042114
+            }
+        },
+        {
+            "attributes": [
+                "cheater"
+            ],
+            "steamid": "[U:1:637039665]",
+            "proof": [
+                "https://discord.com/channels/354645865773924352/1578027598448164935"
+            ],
+            "last_seen": {
+                "time": 1796314746
             }
         },
         {
@@ -79708,6 +79756,42 @@
             "attributes": [
                 "cheater"
             ],
+            "steamid": "[U:1:1423243171]",
+            "proof": [
+                "https://discord.com/channels/354645865773924352/1578063079000772750"
+            ],
+            "last_seen": {
+                "time": 1796314278
+            }
+        },
+        {
+            "attributes": [
+                "cheater"
+            ],
+            "steamid": "[U:1:1024863685]",
+            "proof": [
+                "https://discord.com/channels/354645865773924352/1578062343273848872"
+            ],
+            "last_seen": {
+                "time": 1796314798
+            }
+        },
+        {
+            "attributes": [
+                "cheater"
+            ],
+            "steamid": "[U:1:1814701758]",
+            "proof": [
+                "https://discord.com/channels/354645865773924352/1578062343273848872"
+            ],
+            "last_seen": {
+                "time": 1796314798
+            }
+        },
+        {
+            "attributes": [
+                "cheater"
+            ],
             "steamid": "[U:1:679416556]",
             "proof": [
                 "https://discord.com/channels/354645865773924352/1574053920743882782"
@@ -80284,12 +80368,36 @@
             "attributes": [
                 "cheater"
             ],
+            "steamid": "[U:1:637211778]",
+            "proof": [
+                "https://discord.com/channels/354645865773924352/1578088084698832936"
+            ],
+            "last_seen": {
+                "time": 1796316835
+            }
+        },
+        {
+            "attributes": [
+                "cheater"
+            ],
             "steamid": "[U:1:678801350]",
             "proof": [
                 "https://discord.com/channels/354645865773924352/1576595684776222960"
             ],
             "last_seen": {
                 "time": 1795962327
+            }
+        },
+        {
+            "attributes": [
+                "cheater"
+            ],
+            "steamid": "[U:1:735447740]",
+            "proof": [
+                "https://discord.com/channels/354645865773924352/1578044640119095438"
+            ],
+            "last_seen": {
+                "time": 1796314470
             }
         },
         {
