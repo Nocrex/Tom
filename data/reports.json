@@ -6786,7 +6786,7 @@
         ]
     },
     "1189416538567086123": {
-        "count": 13,
+        "count": 17,
         "profile_id": 76561198597231155,
         "reports": [
             {
@@ -6935,6 +6935,46 @@
                     }
                 },
                 "points": 1,
+                "verified": true
+            },
+            {
+                "date": "2026-12-03T06:03:56.737803+00:00",
+                "msg": "https://discord.com/channels/354645865773924352/1577926228344832090 <@1189416538567086123> (slep) cheater exposed (+1 points, 14 total)",
+                "players": {
+                    "76561198597352840": {
+                        "kind": "cheater",
+                        "last_seen": "2026-12-03T06:03:56.737803+00:00"
+                    }
+                },
+                "points": 1,
+                "verified": true
+            },
+            {
+                "date": "2026-12-03T06:04:15.776245+00:00",
+                "msg": "https://discord.com/channels/354645865773924352/1577926442136768582 <@1189416538567086123> (slep) cheater exposed (+1 points, 15 total)",
+                "players": {
+                    "76561198594697232": {
+                        "kind": "cheater",
+                        "last_seen": "2026-12-03T06:04:15.776245+00:00"
+                    }
+                },
+                "points": 1,
+                "verified": true
+            },
+            {
+                "date": "2026-12-03T06:46:23.886234+00:00",
+                "msg": "https://discord.com/channels/354645865773924352/1577936100201070723 <@1189416538567086123> (slep) cheater exposed (+2 points, 17 total)",
+                "players": {
+                    "76561198596940677": {
+                        "kind": "cheater",
+                        "last_seen": "2026-12-03T06:46:23.886234+00:00"
+                    },
+                    "76561198675487050": {
+                        "kind": "cheater",
+                        "last_seen": "2026-12-03T06:46:23.886234+00:00"
+                    }
+                },
+                "points": 2,
                 "verified": true
             }
         ]
