@@ -6196,7 +6196,7 @@
         ]
     },
     "1155558450525372571": {
-        "count": 58,
+        "count": 59,
         "profile_id": 76561198259327022,
         "reports": [
             {
@@ -6818,6 +6818,18 @@
                     "76561199125751666": {
                         "kind": "cheater",
                         "last_seen": "2026-12-05T22:36:25.358810+00:00"
+                    }
+                },
+                "points": 1,
+                "verified": true
+            },
+            {
+                "date": "2026-12-05T23:09:13.375308+00:00",
+                "msg": "https://discord.com/channels/354645865773924352/1578147023788711956 <@1155558450525372571> (kv.bin) cheater exposed (+1 points, 59 total)",
+                "players": {
+                    "76561199880910834": {
+                        "kind": "cheater",
+                        "last_seen": "2026-12-05T23:09:13.375308+00:00"
                     }
                 },
                 "points": 1,
@@ -28624,7 +28636,7 @@
         ]
     },
     "293943718233505802": {
-        "count": 111,
+        "count": 113,
         "profile_id": 76561198748035294,
         "reports": [
             {
@@ -29813,6 +29825,30 @@
                     }
                 },
                 "points": 2,
+                "verified": true
+            },
+            {
+                "date": "2026-12-05T23:07:32.578253+00:00",
+                "msg": "https://discord.com/channels/354645865773924352/1578147622890504335 <@293943718233505802> (doorknob) cheater exposed (+1 points, 112 total)",
+                "players": {
+                    "76561199004155065": {
+                        "kind": "cheater",
+                        "last_seen": "2026-12-05T23:07:32.578253+00:00"
+                    }
+                },
+                "points": 1,
+                "verified": true
+            },
+            {
+                "date": "2026-12-05T23:11:52.518137+00:00",
+                "msg": "https://discord.com/channels/354645865773924352/1578098638176124959 <@293943718233505802> (doorknob) cheater exposed (+1 points, 113 total)",
+                "players": {
+                    "76561199831618811": {
+                        "kind": "cheater",
+                        "last_seen": "2026-12-05T23:11:52.518137+00:00"
+                    }
+                },
+                "points": 1,
                 "verified": true
             }
         ]
@@ -48933,7 +48969,7 @@
         ]
     },
     "454858232301879297": {
-        "count": 189,
+        "count": 190,
         "profile_id": 76561197994760255,
         "reports": [
             {
@@ -51007,6 +51043,18 @@
                     "76561198674634304": {
                         "kind": "cheater",
                         "last_seen": "2026-12-05T22:38:58.145148+00:00"
+                    }
+                },
+                "points": 1,
+                "verified": true
+            },
+            {
+                "date": "2026-12-05T23:26:21.001044+00:00",
+                "msg": "https://discord.com/channels/354645865773924352/1578908814336331897 <@454858232301879297> (Greenmovie13) cheater exposed (+1 points, 190 total)",
+                "players": {
+                    "76561198909227211": {
+                        "kind": "cheater",
+                        "last_seen": "2026-12-05T23:26:21.001044+00:00"
                     }
                 },
                 "points": 1,
@@ -64847,7 +64895,7 @@
         ]
     },
     "626801591512727574": {
-        "count": 77,
+        "count": 79,
         "profile_id": 76561199075910648,
         "reports": [
             {
@@ -65632,6 +65680,22 @@
                     }
                 },
                 "points": 1,
+                "verified": true
+            },
+            {
+                "date": "2026-12-05T23:04:20.008338+00:00",
+                "msg": "https://discord.com/channels/354645865773924352/1578216418468692078 <@626801591512727574> (tex) cheater exposed (+2 points, 79 total)",
+                "players": {
+                    "76561198594351177": {
+                        "kind": "cheater",
+                        "last_seen": "2026-12-05T23:04:20.008338+00:00"
+                    },
+                    "76561198675443824": {
+                        "kind": "cheater",
+                        "last_seen": "2026-12-05T23:04:20.008338+00:00"
+                    }
+                },
+                "points": 2,
                 "verified": true
             }
         ]
