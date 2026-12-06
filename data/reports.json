@@ -30080,7 +30080,7 @@
         ]
     },
     "301291792270098432": {
-        "count": 16,
+        "count": 17,
         "profile_id": 76561198110675264,
         "reports": [
             {
@@ -30246,6 +30246,18 @@
                     "76561199021162175": {
                         "kind": "cheater",
                         "last_seen": "2026-12-02T21:27:04.461311+00:00"
+                    }
+                },
+                "points": 1,
+                "verified": true
+            },
+            {
+                "date": "2026-12-06T19:08:05.160887+00:00",
+                "msg": "https://discord.com/channels/354645865773924352/1579163417120604275 <@301291792270098432> (Mike\u0443) cheater exposed (+1 points, 17 total)",
+                "players": {
+                    "76561198010182010": {
+                        "kind": "cheater",
+                        "last_seen": "2026-12-06T19:08:05.160887+00:00"
                     }
                 },
                 "points": 1,
@@ -39774,7 +39786,7 @@
         ]
     },
     "365145249074642956": {
-        "count": 212,
+        "count": 213,
         "profile_id": 76561198414556771,
         "reports": [
             {
@@ -42204,6 +42216,18 @@
                 },
                 "points": 1,
                 "verified": true
+            },
+            {
+                "date": "2026-12-06T19:11:33.091931+00:00",
+                "msg": "https://discord.com/channels/354645865773924352/1579149525942272143 <@365145249074642956> (Teltta) cheater exposed (+1 points, 213 total)",
+                "players": {
+                    "76561199085449494": {
+                        "kind": "cheater",
+                        "last_seen": "2026-12-06T19:11:33.091931+00:00"
+                    }
+                },
+                "points": 1,
+                "verified": true
             }
         ]
     },
@@ -43890,7 +43914,7 @@
         ]
     },
     "398327160663834627": {
-        "count": 109,
+        "count": 110,
         "profile_id": 76561198805021335,
         "reports": [
             {
@@ -45063,6 +45087,18 @@
                     }
                 },
                 "points": 2,
+                "verified": true
+            },
+            {
+                "date": "2026-12-06T19:23:08.452774+00:00",
+                "msg": "https://discord.com/channels/354645865773924352/1579180014048518174 <@398327160663834627> (123wenhuaxu) cheater exposed (+1 points, 110 total)",
+                "players": {
+                    "76561199796989139": {
+                        "kind": "cheater",
+                        "last_seen": "2026-12-06T19:23:08.452774+00:00"
+                    }
+                },
+                "points": 1,
                 "verified": true
             }
         ]
