@@ -27757,7 +27757,7 @@
         ]
     },
     "292025507518611458": {
-        "count": 115,
+        "count": 116,
         "profile_id": 76561198042509428,
         "reports": [
             {
@@ -28716,18 +28716,6 @@
                 "verified": true
             },
             {
-                "date": "2026-08-24T00:07:38.530037+00:00",
-                "msg": "https://discord.com/channels/354645865773924352/1540145507203158046 <@292025507518611458> (AMOGUS) cheater exposed (+1 points, 89 total)",
-                "players": {
-                    "76561199816055930": {
-                        "kind": "cheater",
-                        "last_seen": "2026-08-24T00:07:38.530037+00:00"
-                    }
-                },
-                "points": 1,
-                "verified": true
-            },
-            {
                 "date": "2026-09-05T18:59:17.475128+00:00",
                 "msg": "https://discord.com/channels/354645865773924352/1545516812312117270 <@292025507518611458> (AMOGUS) cheater exposed (+1 points, 90 total)",
                 "players": {
@@ -28978,6 +28966,22 @@
                     "76561198785389168": {
                         "kind": "cheater",
                         "last_seen": "2026-11-22T13:44:23.772627+00:00"
+                    }
+                },
+                "points": 2,
+                "verified": true
+            },
+            {
+                "date": "2026-12-08T00:18:52.867198+00:00",
+                "msg": "https://discord.com/channels/354645865773924352/1540145507203158046 <@292025507518611458> (AMOGUS) cheater exposed (+2 points, 116 total)",
+                "players": {
+                    "76561197994970129": {
+                        "kind": "cheater",
+                        "last_seen": "2026-12-08T00:18:52.867198+00:00"
+                    },
+                    "76561199816055930": {
+                        "kind": "cheater",
+                        "last_seen": "2026-12-08T00:18:52.867198+00:00"
                     }
                 },
                 "points": 2,
