@@ -49467,7 +49467,7 @@
         ]
     },
     "454858232301879297": {
-        "count": 196,
+        "count": 197,
         "profile_id": 76561197994760255,
         "reports": [
             {
@@ -51612,6 +51612,18 @@
                     }
                 },
                 "points": 2,
+                "verified": true
+            },
+            {
+                "date": "2026-12-08T18:35:16.077736+00:00",
+                "msg": "https://discord.com/channels/354645865773924352/1579913371703181353 <@454858232301879297> (Greenmovie13) cheater exposed (+1 points, 197 total)",
+                "players": {
+                    "76561198027073521": {
+                        "kind": "cheater",
+                        "last_seen": "2026-12-08T18:35:16.077736+00:00"
+                    }
+                },
+                "points": 1,
                 "verified": true
             }
         ]
