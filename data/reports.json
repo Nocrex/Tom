@@ -47161,6 +47161,18 @@
                 },
                 "points": 0,
                 "verified": false
+            },
+            {
+                "date": "2026-12-12T03:57:04.963029+00:00",
+                "msg": "https://discord.com/channels/354645865773924352/1581141183034564750 <@444191652437950465> (Quinlan) cheater exposed (+0 points, 0 total)",
+                "players": {
+                    "76561198142893003": {
+                        "kind": "cheater",
+                        "last_seen": "2026-12-12T03:57:04.963029+00:00"
+                    }
+                },
+                "points": 0,
+                "verified": false
             }
         ]
     },
