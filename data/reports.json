@@ -50241,7 +50241,7 @@
         ]
     },
     "454858232301879297": {
-        "count": 198,
+        "count": 200,
         "profile_id": 76561197994760255,
         "reports": [
             {
@@ -52407,6 +52407,30 @@
                     "76561198603795968": {
                         "kind": "cheater",
                         "last_seen": "2026-12-11T02:22:27.824848+00:00"
+                    }
+                },
+                "points": 1,
+                "verified": true
+            },
+            {
+                "date": "2026-12-11T23:48:39.485697+00:00",
+                "msg": "https://discord.com/channels/354645865773924352/1581018051082584306 <@454858232301879297> (Greenmovie13) cheater exposed (+1 points, 199 total)",
+                "players": {
+                    "76561199803331280": {
+                        "kind": "cheater",
+                        "last_seen": "2026-12-11T23:48:39.485697+00:00"
+                    }
+                },
+                "points": 1,
+                "verified": true
+            },
+            {
+                "date": "2026-12-11T23:53:59.407546+00:00",
+                "msg": "https://discord.com/channels/354645865773924352/1581014311331958894 <@454858232301879297> (Greenmovie13) cheater exposed (+1 points, 200 total)",
+                "players": {
+                    "76561198319175902": {
+                        "kind": "cheater",
+                        "last_seen": "2026-12-11T23:53:59.407546+00:00"
                     }
                 },
                 "points": 1,
@@ -69445,7 +69469,7 @@
         ]
     },
     "702280983738581012": {
-        "count": 6,
+        "count": 8,
         "profile_id": 76561198964350076,
         "reports": [
             {
@@ -69510,6 +69534,22 @@
                     }
                 },
                 "points": 1,
+                "verified": true
+            },
+            {
+                "date": "2026-12-11T23:26:42.503513+00:00",
+                "msg": "https://discord.com/channels/354645865773924352/1580982587957051495 <@702280983738581012> (Formosa) cheater exposed (+2 points, 8 total)",
+                "players": {
+                    "76561197995445518": {
+                        "kind": "cheater",
+                        "last_seen": "2026-12-11T23:26:42.503513+00:00"
+                    },
+                    "76561198063215158": {
+                        "kind": "cheater",
+                        "last_seen": "2026-12-11T23:26:42.503513+00:00"
+                    }
+                },
+                "points": 2,
                 "verified": true
             }
         ]
@@ -72075,7 +72115,7 @@
                 "players": {
                     "76561199728503714": {
                         "kind": "cheater",
-                        "last_seen": "2026-11-13T17:23:27.586193+00:00"
+                        "last_seen": "2026-12-11T00:00:00"
                     }
                 },
                 "points": 1,
