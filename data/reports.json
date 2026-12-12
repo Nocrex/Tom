@@ -39406,7 +39406,7 @@
         "reports": []
     },
     "349192941367066624": {
-        "count": 92,
+        "count": 93,
         "profile_id": 76561198262914979,
         "reports": [
             {
@@ -40475,6 +40475,18 @@
                     }
                 },
                 "points": 2,
+                "verified": true
+            },
+            {
+                "date": "2026-12-12T18:20:46.482779+00:00",
+                "msg": "https://discord.com/channels/354645865773924352/1581338397211885568 <@349192941367066624> (Konuman) cheater exposed (+1 points, 93 total)",
+                "players": {
+                    "76561199869787212": {
+                        "kind": "cheater",
+                        "last_seen": "2026-12-12T18:20:46.482779+00:00"
+                    }
+                },
+                "points": 1,
                 "verified": true
             }
         ]
