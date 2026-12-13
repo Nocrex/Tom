@@ -4,8 +4,8 @@
         "authors": [
             "All contributors in the hackerpolice channel"
         ],
-        "description": "List of cheaters reported in the hackerpolice channel on the Vorobey discord server, last updated 2026-12-13 15:50:06",
-        "title": "vorobey-hackerpolice - 2026-12-13 15:50:06",
+        "description": "List of cheaters reported in the hackerpolice channel on the Vorobey discord server, last updated 2026-12-13 16:23:00",
+        "title": "vorobey-hackerpolice - 2026-12-13 16:23:00",
         "update_url": "https://raw.githubusercontent.com/Nocrex/Tom/refs/heads/main/../data/playerlist.vorobey-hackerpolice.json"
     },
     "players": [
@@ -75644,7 +75644,7 @@
                 "https://discord.com/channels/354645865773924352/1581186627173359696"
             ],
             "last_seen": {
-                "time": 1797072563
+                "time": 1797177815
             }
         },
         {
@@ -79876,6 +79876,18 @@
             "attributes": [
                 "cheater"
             ],
+            "steamid": "[U:1:627898101]",
+            "proof": [
+                "https://discord.com/channels/354645865773924352/1581579029855735946"
+            ],
+            "last_seen": {
+                "time": 1797178980
+            }
+        },
+        {
+            "attributes": [
+                "cheater"
+            ],
             "steamid": "[U:1:1240033167]",
             "proof": [
                 "https://discord.com/channels/354645865773924352/1121780046928023613/1224821825108840669"
@@ -83508,6 +83520,18 @@
             ],
             "last_seen": {
                 "time": 1797171677
+            }
+        },
+        {
+            "attributes": [
+                "cheater"
+            ],
+            "steamid": "[U:1:1195928932]",
+            "proof": [
+                "https://discord.com/channels/354645865773924352/1581377740211490876"
+            ],
+            "last_seen": {
+                "time": 1797177910
             }
         },
         {
