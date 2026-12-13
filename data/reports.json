@@ -11600,7 +11600,7 @@
         ]
     },
     "1322719205765677076": {
-        "count": 2,
+        "count": 3,
         "profile_id": 76561199514933257,
         "reports": [
             {
@@ -11617,6 +11617,18 @@
                     }
                 },
                 "points": 2,
+                "verified": true
+            },
+            {
+                "date": "2026-12-13T13:09:13.425064+00:00",
+                "msg": "https://discord.com/channels/354645865773924352/1581570957594591282 <@1322719205765677076> (Luch) cheater exposed (+1 points, 3 total)",
+                "players": {
+                    "76561198649634267": {
+                        "kind": "cheater",
+                        "last_seen": "2026-12-13T13:09:13.425064+00:00"
+                    }
+                },
+                "points": 1,
                 "verified": true
             }
         ]
@@ -15209,7 +15221,7 @@
         ]
     },
     "1446100547479535656": {
-        "count": 2,
+        "count": 4,
         "profile_id": 76561198009979265,
         "reports": [
             {
@@ -15234,6 +15246,22 @@
                     }
                 },
                 "points": 1,
+                "verified": true
+            },
+            {
+                "date": "2026-12-13T13:33:55.657542+00:00",
+                "msg": "https://discord.com/channels/354645865773924352/1581553040132018337 <@1446100547479535656> (minkyung) cheater exposed (+2 points, 4 total)",
+                "players": {
+                    "76561198686345492": {
+                        "kind": "cheater",
+                        "last_seen": "2026-12-13T13:33:55.657542+00:00"
+                    },
+                    "76561198774817110": {
+                        "kind": "cheater",
+                        "last_seen": "2026-12-13T13:33:55.657542+00:00"
+                    }
+                },
+                "points": 2,
                 "verified": true
             }
         ]
