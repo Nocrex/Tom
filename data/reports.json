@@ -31149,7 +31149,7 @@
                 "players": {
                     "76561198606804553": {
                         "kind": "cheater",
-                        "last_seen": "2026-12-01T01:40:20.716361+00:00"
+                        "last_seen": "2026-12-16T15:09:12.701379+00:00"
                     }
                 },
                 "points": 1,
@@ -38775,6 +38775,18 @@
                     }
                 },
                 "points": 1,
+                "verified": true
+            },
+            {
+                "date": "2026-12-16T15:44:09.016104+00:00",
+                "msg": "https://discord.com/channels/354645865773924352/1582784988095717386 <@310505171954434049> (Master Of Noob) cheater exposed (+0 points, 256 total)",
+                "players": {
+                    "76561199075656986": {
+                        "kind": "cheater",
+                        "last_seen": "2026-12-16T15:44:09.016104+00:00"
+                    }
+                },
+                "points": 0,
                 "verified": true
             }
         ]
