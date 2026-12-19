@@ -4716,7 +4716,7 @@
         ]
     },
     "1093182781691019385": {
-        "count": 38,
+        "count": 40,
         "profile_id": 76561198410109252,
         "reports": [
             {
@@ -5146,6 +5146,30 @@
                     "76561198799747728": {
                         "kind": "cheater",
                         "last_seen": "2026-12-12T10:52:28.203715+00:00"
+                    }
+                },
+                "points": 1,
+                "verified": true
+            },
+            {
+                "date": "2026-12-18T23:53:51.313944+00:00",
+                "msg": "https://discord.com/channels/354645865773924352/1583632187645763674 <@1093182781691019385> (rec) cheater exposed (+1 points, 39 total)",
+                "players": {
+                    "76561199224959544": {
+                        "kind": "cheater",
+                        "last_seen": "2026-12-18T23:53:51.313944+00:00"
+                    }
+                },
+                "points": 1,
+                "verified": true
+            },
+            {
+                "date": "2026-12-18T23:58:13.652790+00:00",
+                "msg": "https://discord.com/channels/354645865773924352/1583626849429233684 <@1093182781691019385> (rec) cheater exposed (+1 points, 40 total)",
+                "players": {
+                    "76561199852241797": {
+                        "kind": "cheater",
+                        "last_seen": "2026-12-18T23:58:13.652790+00:00"
                     }
                 },
                 "points": 1,
@@ -19720,7 +19744,7 @@
         ]
     },
     "1558945040959537155": {
-        "count": 2,
+        "count": 3,
         "profile_id": 76561199465235305,
         "reports": [
             {
@@ -19737,6 +19761,18 @@
                     }
                 },
                 "points": 2,
+                "verified": true
+            },
+            {
+                "date": "2026-12-18T23:50:51.533236+00:00",
+                "msg": "https://discord.com/channels/354645865773924352/1583628981716910140 <@1558945040959537155> (JasonTxt2) cheater exposed (+1 points, 3 total)",
+                "players": {
+                    "76561198603581747": {
+                        "kind": "cheater",
+                        "last_seen": "2026-12-18T23:50:51.533236+00:00"
+                    }
+                },
+                "points": 1,
                 "verified": true
             }
         ]
