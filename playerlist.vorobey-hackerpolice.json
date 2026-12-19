@@ -4,8 +4,8 @@
         "authors": [
             "All contributors in the hackerpolice channel"
         ],
-        "description": "List of cheaters reported in the hackerpolice channel on the Vorobey discord server, last updated 2026-12-19 19:55:18",
-        "title": "vorobey-hackerpolice - 2026-12-19 19:55:18",
+        "description": "List of cheaters reported in the hackerpolice channel on the Vorobey discord server, last updated 2026-12-19 22:45:19",
+        "title": "vorobey-hackerpolice - 2026-12-19 22:45:19",
         "update_url": "https://raw.githubusercontent.com/Nocrex/Tom/refs/heads/main/playerlist.vorobey-hackerpolice.json"
     },
     "players": [
@@ -5708,6 +5708,18 @@
             "attributes": [
                 "cheater"
             ],
+            "steamid": "[U:1:1851781129]",
+            "proof": [
+                "https://discord.com/channels/354645865773924352/1583655887271100457"
+            ],
+            "last_seen": {
+                "time": 1797720318
+            }
+        },
+        {
+            "attributes": [
+                "cheater"
+            ],
             "steamid": "[U:1:1094005667]",
             "proof": [
                 "https://discord.com/channels/354645865773924352/1581163660158566482"
@@ -8304,6 +8316,30 @@
             ],
             "last_seen": {
                 "time": 1797592071
+            }
+        },
+        {
+            "attributes": [
+                "cheater"
+            ],
+            "steamid": "[U:1:751050635]",
+            "proof": [
+                "https://discord.com/channels/354645865773924352/1583960274267017326"
+            ],
+            "last_seen": {
+                "time": 1797719444
+            }
+        },
+        {
+            "attributes": [
+                "cheater"
+            ],
+            "steamid": "[U:1:1268002834]",
+            "proof": [
+                "https://discord.com/channels/354645865773924352/1583960274267017326"
+            ],
+            "last_seen": {
+                "time": 1797719444
             }
         },
         {
