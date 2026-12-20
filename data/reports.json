@@ -1602,7 +1602,7 @@
         ]
     },
     "1083466350376276069": {
-        "count": 302,
+        "count": 304,
         "profile_id": 76561199071473686,
         "reports": [
             {
@@ -4832,6 +4832,30 @@
                     "76561199892260269": {
                         "kind": "cheater",
                         "last_seen": "2026-12-20T09:30:14.899841+00:00"
+                    }
+                },
+                "points": 1,
+                "verified": true
+            },
+            {
+                "date": "2026-12-20T15:51:30.719621+00:00",
+                "msg": "https://discord.com/channels/354645865773924352/1584193001553399818 <@1083466350376276069> (\ua748\u0574\u0581\u0581\u0561\u0585\u027e\u028d) cheater exposed (+1 points, 303 total)",
+                "players": {
+                    "76561199238975859": {
+                        "kind": "cheater",
+                        "last_seen": "2026-12-20T15:51:30.719621+00:00"
+                    }
+                },
+                "points": 1,
+                "verified": true
+            },
+            {
+                "date": "2026-12-20T15:57:15.699833+00:00",
+                "msg": "https://discord.com/channels/354645865773924352/1584234691618283571 <@1083466350376276069> (\ua748\u0574\u0581\u0581\u0561\u0585\u027e\u028d) cheater exposed (+1 points, 304 total)",
+                "players": {
+                    "76561199198761789": {
+                        "kind": "cheater",
+                        "last_seen": "2026-12-20T15:57:15.699833+00:00"
                     }
                 },
                 "points": 1,
@@ -48943,7 +48967,7 @@
         ]
     },
     "451418782678777856": {
-        "count": 303,
+        "count": 306,
         "profile_id": 76561198157038283,
         "reports": [
             {
@@ -52261,6 +52285,42 @@
                     "76561199197067284": {
                         "kind": "cheater",
                         "last_seen": "2026-12-20T14:59:08.225338+00:00"
+                    }
+                },
+                "points": 1,
+                "verified": true
+            },
+            {
+                "date": "2026-12-20T15:07:37.968348+00:00",
+                "msg": "https://discord.com/channels/354645865773924352/1583846992399044740 <@451418782678777856> (BrokenMartin) cheater exposed (+1 points, 304 total)",
+                "players": {
+                    "76561199012332233": {
+                        "kind": "cheater",
+                        "last_seen": "2026-12-20T15:07:37.968348+00:00"
+                    }
+                },
+                "points": 1,
+                "verified": true
+            },
+            {
+                "date": "2026-12-20T15:36:39.267918+00:00",
+                "msg": "https://discord.com/channels/354645865773924352/1583847493895065792 <@451418782678777856> (BrokenMartin) cheater exposed (+1 points, 305 total)",
+                "players": {
+                    "76561198738854763": {
+                        "kind": "cheater",
+                        "last_seen": "2026-12-20T15:36:39.267918+00:00"
+                    }
+                },
+                "points": 1,
+                "verified": true
+            },
+            {
+                "date": "2026-12-20T15:56:35.325373+00:00",
+                "msg": "https://discord.com/channels/354645865773924352/1583885878168920246 <@451418782678777856> (BrokenMartin) cheater exposed (+1 points, 306 total)",
+                "players": {
+                    "76561199843160287": {
+                        "kind": "cheater",
+                        "last_seen": "2026-12-20T15:56:35.325373+00:00"
                     }
                 },
                 "points": 1,
@@ -57181,7 +57241,7 @@
                 "players": {
                     "76561199023652184": {
                         "kind": "cheater",
-                        "last_seen": "2026-10-14T00:00:00"
+                        "last_seen": "2026-12-20T15:06:25.647718+00:00"
                     }
                 },
                 "points": 1,
