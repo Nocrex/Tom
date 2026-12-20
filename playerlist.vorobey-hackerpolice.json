@@ -4,8 +4,8 @@
         "authors": [
             "All contributors in the hackerpolice channel"
         ],
-        "description": "List of cheaters reported in the hackerpolice channel on the Vorobey discord server, last updated 2026-12-20 12:13:08",
-        "title": "vorobey-hackerpolice - 2026-12-20 12:13:08",
+        "description": "List of cheaters reported in the hackerpolice channel on the Vorobey discord server, last updated 2026-12-20 14:59:08",
+        "title": "vorobey-hackerpolice - 2026-12-20 14:59:08",
         "update_url": "https://raw.githubusercontent.com/Nocrex/Tom/refs/heads/main/playerlist.vorobey-hackerpolice.json"
     },
     "players": [
@@ -17934,7 +17934,7 @@
                 "https://discord.com/channels/354645865773924352/1383514702625247263"
             ],
             "last_seen": {
-                "time": 1749926009
+                "time": 1797638400
             }
         },
         {
@@ -49342,7 +49342,7 @@
                 "https://discord.com/channels/354645865773924352/1569738784403234826"
             ],
             "last_seen": {
-                "time": 1794337157
+                "time": 1797638400
             }
         },
         {
@@ -49402,7 +49402,7 @@
                 "https://discord.com/channels/354645865773924352/1569963744786915388"
             ],
             "last_seen": {
-                "time": 1794405016
+                "time": 1797552000
             }
         },
         {
@@ -55446,6 +55446,18 @@
             ],
             "last_seen": {
                 "time": 1797703997
+            }
+        },
+        {
+            "attributes": [
+                "cheater"
+            ],
+            "steamid": "[U:1:1236801556]",
+            "proof": [
+                "https://discord.com/channels/354645865773924352/1583856299865669693"
+            ],
+            "last_seen": {
+                "time": 1797778748
             }
         },
         {
@@ -82053,7 +82065,7 @@
                 "https://discord.com/channels/354645865773924352/1513125942115958935"
             ],
             "last_seen": {
-                "time": 1780830468
+                "time": 1797552000
             }
         },
         {
