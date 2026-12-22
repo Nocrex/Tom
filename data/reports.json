@@ -52729,7 +52729,7 @@
         ]
     },
     "454858232301879297": {
-        "count": 209,
+        "count": 210,
         "profile_id": 76561197994760255,
         "reports": [
             {
@@ -55031,6 +55031,18 @@
                 },
                 "points": 1,
                 "verified": true
+            },
+            {
+                "date": "2026-12-22T12:59:33.307576+00:00",
+                "msg": "https://discord.com/channels/354645865773924352/1584757830605348955 <@454858232301879297> (Greenmovie13) cheater exposed (+1 points, 210 total)",
+                "players": {
+                    "76561198255188547": {
+                        "kind": "cheater",
+                        "last_seen": "2026-12-22T12:59:33.307576+00:00"
+                    }
+                },
+                "points": 1,
+                "verified": true
             }
         ]
     },
@@ -55131,7 +55143,7 @@
         ]
     },
     "463913931354931210": {
-        "count": 106,
+        "count": 107,
         "profile_id": 76561198164668247,
         "reports": [
             {
@@ -56277,6 +56289,18 @@
                     "76561199139367761": {
                         "kind": "cheater",
                         "last_seen": "2026-12-22T01:16:22.712056+00:00"
+                    }
+                },
+                "points": 1,
+                "verified": true
+            },
+            {
+                "date": "2026-12-22T12:50:43.972277+00:00",
+                "msg": "https://discord.com/channels/354645865773924352/1584749054984978462 <@463913931354931210> (Baakymre) cheater exposed (+1 points, 107 total)",
+                "players": {
+                    "76561199003290512": {
+                        "kind": "cheater",
+                        "last_seen": "2026-12-22T12:50:43.972277+00:00"
                     }
                 },
                 "points": 1,
