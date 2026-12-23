@@ -4,8 +4,8 @@
         "authors": [
             "All contributors in the hackerpolice channel"
         ],
-        "description": "List of cheaters reported in the hackerpolice channel on the Vorobey discord server, last updated 2026-12-23 15:45:09",
-        "title": "vorobey-hackerpolice - 2026-12-23 15:45:09",
+        "description": "List of cheaters reported in the hackerpolice channel on the Vorobey discord server, last updated 2026-12-23 18:35:09",
+        "title": "vorobey-hackerpolice - 2026-12-23 18:35:09",
         "update_url": "https://raw.githubusercontent.com/Nocrex/Tom/refs/heads/main/playerlist.vorobey-hackerpolice.json"
     },
     "players": [
@@ -15637,6 +15637,30 @@
             "attributes": [
                 "cheater"
             ],
+            "steamid": "[U:1:637921741]",
+            "proof": [
+                "https://discord.com/channels/354645865773924352/1585282856639275200"
+            ],
+            "last_seen": {
+                "time": 1798050885
+            }
+        },
+        {
+            "attributes": [
+                "cheater"
+            ],
+            "steamid": "[U:1:1562247898]",
+            "proof": [
+                "https://discord.com/channels/354645865773924352/1585306467077070858"
+            ],
+            "last_seen": {
+                "time": 1798050909
+            }
+        },
+        {
+            "attributes": [
+                "cheater"
+            ],
             "steamid": "[U:1:687039137]",
             "proof": [
                 "https://discord.com/channels/354645865773924352/1572075388551700571"
@@ -24872,6 +24896,18 @@
             ],
             "last_seen": {
                 "time": 1798014754
+            }
+        },
+        {
+            "attributes": [
+                "cheater"
+            ],
+            "steamid": "[U:1:1532933479]",
+            "proof": [
+                "https://discord.com/channels/354645865773924352/1585256420239081472"
+            ],
+            "last_seen": {
+                "time": 1798050867
             }
         },
         {
