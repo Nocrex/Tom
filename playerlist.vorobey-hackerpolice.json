@@ -4,8 +4,8 @@
         "authors": [
             "All contributors in the hackerpolice channel"
         ],
-        "description": "List of cheaters reported in the hackerpolice channel on the Vorobey discord server, last updated 2026-12-23 18:35:09",
-        "title": "vorobey-hackerpolice - 2026-12-23 18:35:09",
+        "description": "List of cheaters reported in the hackerpolice channel on the Vorobey discord server, last updated 2026-12-24 09:55:51",
+        "title": "vorobey-hackerpolice - 2026-12-24 09:55:51",
         "update_url": "https://raw.githubusercontent.com/Nocrex/Tom/refs/heads/main/playerlist.vorobey-hackerpolice.json"
     },
     "players": [
@@ -5318,6 +5318,18 @@
             ],
             "last_seen": {
                 "time": 1798040708
+            }
+        },
+        {
+            "attributes": [
+                "cheater"
+            ],
+            "steamid": "[U:1:341463644]",
+            "proof": [
+                "https://discord.com/channels/354645865773924352/1585318247388020887"
+            ],
+            "last_seen": {
+                "time": 1798105958
             }
         },
         {
@@ -60432,6 +60444,18 @@
             "attributes": [
                 "cheater"
             ],
+            "steamid": "[U:1:1873942368]",
+            "proof": [
+                "https://discord.com/channels/354645865773924352/1585343615809622141"
+            ],
+            "last_seen": {
+                "time": 1798105573
+            }
+        },
+        {
+            "attributes": [
+                "cheater"
+            ],
             "steamid": "[U:1:1670331701]",
             "proof": [
                 "https://discord.com/channels/354645865773924352/1121780046928023613/1228054325444476989"
@@ -83338,6 +83362,18 @@
             ],
             "last_seen": {
                 "time": 1797450493
+            }
+        },
+        {
+            "attributes": [
+                "cheater"
+            ],
+            "steamid": "[U:1:996852163]",
+            "proof": [
+                "https://discord.com/channels/354645865773924352/1585329914830266518"
+            ],
+            "last_seen": {
+                "time": 1798106150
             }
         },
         {
