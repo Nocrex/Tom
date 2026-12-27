@@ -80835,7 +80835,7 @@
         ]
     },
     "910055890311315496": {
-        "count": 3,
+        "count": 4,
         "profile_id": 76561199131014876,
         "reports": [
             {
@@ -80856,6 +80856,18 @@
                     }
                 },
                 "points": 3,
+                "verified": true
+            },
+            {
+                "date": "2026-12-27T11:44:13.520512+00:00",
+                "msg": "https://discord.com/channels/354645865773924352/1586707709485519048 <@910055890311315496> (Nemets C++) cheater exposed (+1 points, 4 total)",
+                "players": {
+                    "76561199415644223": {
+                        "kind": "cheater",
+                        "last_seen": "2026-12-27T11:44:13.520512+00:00"
+                    }
+                },
+                "points": 1,
                 "verified": true
             }
         ]
