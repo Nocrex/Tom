@@ -4,8 +4,8 @@
         "authors": [
             "All contributors in the hackerpolice channel"
         ],
-        "description": "List of cheaters reported in the hackerpolice channel on the Vorobey discord server, last updated 2026-12-27 11:44:14",
-        "title": "vorobey-hackerpolice - 2026-12-27 11:44:14",
+        "description": "List of cheaters reported in the hackerpolice channel on the Vorobey discord server, last updated 2026-12-27 12:14:02",
+        "title": "vorobey-hackerpolice - 2026-12-27 12:14:02",
         "update_url": "https://raw.githubusercontent.com/Nocrex/Tom/refs/heads/main/playerlist.vorobey-hackerpolice.json"
     },
     "players": [
@@ -5437,7 +5437,7 @@
                 "https://discord.com/channels/354645865773924352/1571391919345500283"
             ],
             "last_seen": {
-                "time": 1794746762
+                "time": 1798373499
             }
         },
         {
@@ -5713,7 +5713,7 @@
                 "https://discord.com/channels/354645865773924352/1577058358215844010"
             ],
             "last_seen": {
-                "time": 1796089633
+                "time": 1798373530
             }
         },
         {
@@ -5942,6 +5942,18 @@
             ],
             "last_seen": {
                 "time": 1798242530
+            }
+        },
+        {
+            "attributes": [
+                "cheater"
+            ],
+            "steamid": "[U:1:397995923]",
+            "proof": [
+                "https://discord.com/channels/354645865773924352/1586635889516224652"
+            ],
+            "last_seen": {
+                "time": 1798373328
             }
         },
         {
@@ -60474,6 +60486,18 @@
             ],
             "last_seen": {
                 "time": 1797943843
+            }
+        },
+        {
+            "attributes": [
+                "cheater"
+            ],
+            "steamid": "[U:1:1935711498]",
+            "proof": [
+                "https://discord.com/channels/354645865773924352/1586590231564525679"
+            ],
+            "last_seen": {
+                "time": 1798373641
             }
         },
         {
