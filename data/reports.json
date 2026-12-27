@@ -24540,7 +24540,7 @@
         ]
     },
     "217469993628073994": {
-        "count": 6,
+        "count": 8,
         "profile_id": 76561198074302262,
         "reports": [
             {
@@ -24602,6 +24602,22 @@
                     "76561199501067141": {
                         "kind": "cheater",
                         "last_seen": "2026-08-26T19:09:08.315643+00:00"
+                    }
+                },
+                "points": 2,
+                "verified": true
+            },
+            {
+                "date": "2026-12-27T19:57:32.596305+00:00",
+                "msg": "https://discord.com/channels/354645865773924352/1586812184858460161 <@217469993628073994> (Spoob (Spoob)) cheater exposed (+2 points, 8 total)",
+                "players": {
+                    "76561198450559389": {
+                        "kind": "cheater",
+                        "last_seen": "2026-12-27T19:57:32.596305+00:00"
+                    },
+                    "76561199499260532": {
+                        "kind": "cheater",
+                        "last_seen": "2026-12-27T19:57:32.596305+00:00"
                     }
                 },
                 "points": 2,
@@ -57434,7 +57450,7 @@
         "reports": []
     },
     "469410914874163201": {
-        "count": 16,
+        "count": 17,
         "profile_id": 76561198358863286,
         "reports": [
             {
@@ -57603,6 +57619,18 @@
                     }
                 },
                 "points": 2,
+                "verified": true
+            },
+            {
+                "date": "2026-12-27T19:53:12.817625+00:00",
+                "msg": "https://discord.com/channels/354645865773924352/1586815628411535360 <@469410914874163201> (Vitaly) cheater exposed (+1 points, 17 total)",
+                "players": {
+                    "76561199860611714": {
+                        "kind": "cheater",
+                        "last_seen": "2026-12-27T19:53:12.817625+00:00"
+                    }
+                },
+                "points": 1,
                 "verified": true
             }
         ]
