@@ -4,8 +4,8 @@
         "authors": [
             "All contributors in the hackerpolice channel"
         ],
-        "description": "List of cheaters reported in the hackerpolice channel on the Vorobey discord server, last updated 2026-12-27 20:36:14",
-        "title": "vorobey-hackerpolice - 2026-12-27 20:36:14",
+        "description": "List of cheaters reported in the hackerpolice channel on the Vorobey discord server, last updated 2026-12-27 23:48:33",
+        "title": "vorobey-hackerpolice - 2026-12-27 23:48:33",
         "update_url": "https://raw.githubusercontent.com/Nocrex/Tom/refs/heads/main/playerlist.vorobey-hackerpolice.json"
     },
     "players": [
@@ -8652,6 +8652,18 @@
             ],
             "last_seen": {
                 "time": 1798326029
+            }
+        },
+        {
+            "attributes": [
+                "cheater"
+            ],
+            "steamid": "[U:1:749807097]",
+            "proof": [
+                "https://discord.com/channels/354645865773924352/1586883783360249940"
+            ],
+            "last_seen": {
+                "time": 1798415086
             }
         },
         {
@@ -25112,6 +25124,18 @@
             ],
             "last_seen": {
                 "time": 1798245111
+            }
+        },
+        {
+            "attributes": [
+                "cheater"
+            ],
+            "steamid": "[U:1:1513971800]",
+            "proof": [
+                "https://discord.com/channels/354645865773924352/1586882788265562192"
+            ],
+            "last_seen": {
+                "time": 1798415313
             }
         },
         {
@@ -56610,6 +56634,18 @@
             ],
             "last_seen": {
                 "time": 1798317878
+            }
+        },
+        {
+            "attributes": [
+                "cheater"
+            ],
+            "steamid": "[U:1:1283795554]",
+            "proof": [
+                "https://discord.com/channels/354645865773924352/1586882306507931839"
+            ],
+            "last_seen": {
+                "time": 1798413203
             }
         },
         {
