@@ -72863,7 +72863,7 @@
         ]
     },
     "686673316433625207": {
-        "count": 14,
+        "count": 16,
         "profile_id": 76561199064956467,
         "reports": [
             {
@@ -73008,6 +73008,22 @@
                     }
                 },
                 "points": 1,
+                "verified": true
+            },
+            {
+                "date": "2026-12-29T18:00:11.316891+00:00",
+                "msg": "https://discord.com/channels/354645865773924352/1587505559240970290 <@686673316433625207> (\ud835\ude3c\ud835\ude61\ud835\ude5a\ud835\ude60\u2122) cheater exposed (+2 points, 16 total)",
+                "players": {
+                    "76561198681345817": {
+                        "kind": "cheater",
+                        "last_seen": "2026-12-29T18:00:11.316891+00:00"
+                    },
+                    "76561199178851535": {
+                        "kind": "cheater",
+                        "last_seen": "2026-12-29T18:00:11.316891+00:00"
+                    }
+                },
+                "points": 2,
                 "verified": true
             }
         ]
