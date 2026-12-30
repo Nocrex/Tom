@@ -56443,7 +56443,7 @@
         ]
     },
     "463913931354931210": {
-        "count": 115,
+        "count": 118,
         "profile_id": 76561198164668247,
         "reports": [
             {
@@ -57697,6 +57697,42 @@
                     "76561199442182791": {
                         "kind": "cheater",
                         "last_seen": "2026-12-29T17:18:57.962221+00:00"
+                    }
+                },
+                "points": 1,
+                "verified": true
+            },
+            {
+                "date": "2026-12-30T02:57:25.893490+00:00",
+                "msg": "https://discord.com/channels/354645865773924352/1587202353499471983 <@463913931354931210> (Bekymre) cheater exposed (+1 points, 116 total)",
+                "players": {
+                    "76561198793587977": {
+                        "kind": "cheater",
+                        "last_seen": "2026-12-30T02:57:25.893490+00:00"
+                    }
+                },
+                "points": 1,
+                "verified": true
+            },
+            {
+                "date": "2026-12-30T02:57:34.880279+00:00",
+                "msg": "https://discord.com/channels/354645865773924352/1587209004172709908 <@463913931354931210> (Bekymre) cheater exposed (+1 points, 117 total)",
+                "players": {
+                    "76561198332826853": {
+                        "kind": "cheater",
+                        "last_seen": "2026-12-30T02:57:34.880279+00:00"
+                    }
+                },
+                "points": 1,
+                "verified": true
+            },
+            {
+                "date": "2026-12-30T02:58:14.914984+00:00",
+                "msg": "https://discord.com/channels/354645865773924352/1587215744112791653 <@463913931354931210> (Bekymre) cheater exposed (+1 points, 118 total)",
+                "players": {
+                    "76561199018043874": {
+                        "kind": "cheater",
+                        "last_seen": "2026-12-30T02:58:14.914984+00:00"
                     }
                 },
                 "points": 1,
