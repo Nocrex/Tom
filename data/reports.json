@@ -50679,7 +50679,7 @@
         ]
     },
     "451418782678777856": {
-        "count": 318,
+        "count": 320,
         "profile_id": 76561198157038283,
         "reports": [
             {
@@ -54180,6 +54180,22 @@
                     }
                 },
                 "points": 1,
+                "verified": true
+            },
+            {
+                "date": "2026-12-31T00:36:36.216117+00:00",
+                "msg": "https://discord.com/channels/354645865773924352/1587987906100731904 <@451418782678777856> (BrokenMartin) cheater exposed (+2 points, 320 total)",
+                "players": {
+                    "76561198579144260": {
+                        "kind": "cheater",
+                        "last_seen": "2026-12-31T00:36:36.216117+00:00"
+                    },
+                    "76561198703135050": {
+                        "kind": "cheater",
+                        "last_seen": "2026-12-31T00:36:36.216117+00:00"
+                    }
+                },
+                "points": 2,
                 "verified": true
             }
         ]
