@@ -16604,7 +16604,7 @@
         ]
     },
     "1394443620714545184": {
-        "count": 17,
+        "count": 18,
         "profile_id": 76561199863825135,
         "reports": [
             {
@@ -16777,6 +16777,18 @@
                     }
                 },
                 "points": 2,
+                "verified": true
+            },
+            {
+                "date": "2027-01-01T09:59:23.496586+00:00",
+                "msg": "https://discord.com/channels/354645865773924352/1588333658484244591 <@1394443620714545184> (XhillPanda) cheater exposed (+1 points, 18 total)",
+                "players": {
+                    "76561199090511667": {
+                        "kind": "cheater",
+                        "last_seen": "2027-01-01T09:59:23.496586+00:00"
+                    }
+                },
+                "points": 1,
                 "verified": true
             }
         ]
@@ -21126,7 +21138,7 @@
         ]
     },
     "1555004729606545442": {
-        "count": 4,
+        "count": 5,
         "profile_id": 76561199239552625,
         "reports": [
             {
@@ -21172,6 +21184,18 @@
                     "76561198581555964": {
                         "kind": "cheater",
                         "last_seen": "2026-12-31T15:45:00.867412+00:00"
+                    }
+                },
+                "points": 1,
+                "verified": true
+            },
+            {
+                "date": "2027-01-01T09:59:07.390938+00:00",
+                "msg": "https://discord.com/channels/354645865773924352/1588317436753481809 <@1555004729606545442> (haumea) cheater exposed (+1 points, 5 total)",
+                "players": {
+                    "76561198357697132": {
+                        "kind": "cheater",
+                        "last_seen": "2027-01-01T09:59:07.390938+00:00"
                     }
                 },
                 "points": 1,
