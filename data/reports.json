@@ -1722,7 +1722,7 @@
         ]
     },
     "1083466350376276069": {
-        "count": 320,
+        "count": 321,
         "profile_id": 76561199071473686,
         "reports": [
             {
@@ -5168,6 +5168,18 @@
                     "76561199565843639": {
                         "kind": "cheater",
                         "last_seen": "2027-01-02T13:09:51.495453+00:00"
+                    }
+                },
+                "points": 1,
+                "verified": true
+            },
+            {
+                "date": "2027-01-02T14:07:32.313909+00:00",
+                "msg": "https://discord.com/channels/354645865773924352/1588870345132089405 <@1083466350376276069> (Darkmoon Luggworm) cheater exposed (+1 points, 321 total)",
+                "players": {
+                    "76561198579435887": {
+                        "kind": "cheater",
+                        "last_seen": "2027-01-02T14:07:32.313909+00:00"
                     }
                 },
                 "points": 1,
@@ -17041,7 +17053,7 @@
         ]
     },
     "1446100547479535656": {
-        "count": 17,
+        "count": 18,
         "profile_id": 76561198009979265,
         "reports": [
             {
@@ -17214,6 +17226,18 @@
                     }
                 },
                 "points": 2,
+                "verified": true
+            },
+            {
+                "date": "2027-01-02T14:10:01.881970+00:00",
+                "msg": "https://discord.com/channels/354645865773924352/1588913026818379776 <@1446100547479535656> (minkyung) cheater exposed (+1 points, 18 total)",
+                "players": {
+                    "76561198578769323": {
+                        "kind": "cheater",
+                        "last_seen": "2027-01-02T14:10:01.881970+00:00"
+                    }
+                },
+                "points": 1,
                 "verified": true
             }
         ]
